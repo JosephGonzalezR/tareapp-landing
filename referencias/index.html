@@ -245,49 +245,6 @@
       <div class="ref-hero">
         <div class="badge">Evidencias</div>
         <h1>Evidencias de nuestro trabajo</h1>
-        <!-- CRUCE:INICIO (14-dic-2026): botón que titila hacia la otra página principal (Joseph); sin títulos: el medidor no cambia -->
-        <div class="cruce">
-          <style>
-            [data-int] .cruce{margin:clamp(18px,2.6vw,30px) 0 0!important}
-            [data-int] .cruce a.cruce-btn{position:relative;display:inline-flex;align-items:center;gap:.55em;min-height:48px;
-              padding:.72em 1.15em;background:var(--lima,#C8F03C)!important;color:var(--tinta,#16120E)!important;
-              border:2.5px solid var(--tinta,#16120E);border-radius:999px;box-shadow:4px 4px 0 var(--tinta,#16120E);
-              font-family:"Archivo",system-ui,sans-serif;font-weight:800;font-size:clamp(.9rem,3.8vw,1.06rem);line-height:1.1;
-              letter-spacing:-.005em;text-decoration:none!important;white-space:nowrap;-webkit-tap-highlight-color:transparent;
-              transition:transform .15s ease,box-shadow .15s ease}
-            [data-int] .cruce a.cruce-btn:hover{transform:translate(-2px,-2px);box-shadow:6px 6px 0 var(--tinta,#16120E)}
-            [data-int] .cruce a.cruce-btn:active{transform:translate(2px,2px);box-shadow:2px 2px 0 var(--tinta,#16120E)}
-            [data-int] .cruce a.cruce-btn:focus-visible{outline:3px solid var(--papel,#FFFAF0);outline-offset:5px}
-            [data-int] .cruce .cruce-punto{width:.66em;height:.66em;border-radius:50%;background:var(--coral,#FF5A4E);
-              border:2px solid var(--tinta,#16120E);flex:none}
-            [data-int] .cruce .cruce-flecha{font-weight:900;transition:transform .15s ease}
-            [data-int] .cruce a.cruce-btn:hover .cruce-flecha{transform:translateX(3px)}
-            [data-int] .cruce a.cruce-btn::after{content:"";position:absolute;inset:-2.5px;border-radius:999px;pointer-events:none}
-            @media (prefers-reduced-motion:no-preference){
-              [data-int] .cruce a.cruce-btn::after{animation:cruce-halo 1.8s ease-out infinite}
-              [data-int] .cruce .cruce-punto{animation:cruce-titila .9s ease-in-out infinite alternate}
-            }
-            @keyframes cruce-halo{0%{box-shadow:0 0 0 0 rgba(200,240,60,.9)}70%,100%{box-shadow:0 0 0 16px rgba(200,240,60,0)}}
-            @keyframes cruce-titila{from{opacity:1}to{opacity:.12}}
-          </style>
-          <a class="cruce-btn" href="/procedimiento/" data-ags="cruce: como trabajamos"><span class="cruce-punto" aria-hidden="true"></span><span>Mira cómo trabajamos</span><span class="cruce-flecha" aria-hidden="true">→</span></a>
-          <script>
-            (function(){
-              function despejar(){
-                var b=document.querySelector('.cruce-btn'); if(!b) return;
-                var r=b.getBoundingClientRect(); if(!r.width) return;
-                Array.prototype.forEach.call(document.querySelectorAll('.int-cielo svg'),function(f){
-                  var q=f.getBoundingClientRect();
-                  if(q.right>r.left-24&&q.left<r.right+24&&q.bottom>r.top-24&&q.top<r.bottom+24) f.style.visibility='hidden';
-                });
-              }
-              function luego(){setTimeout(despejar,120);setTimeout(despejar,2900);}
-              if(document.readyState==='complete') luego(); else window.addEventListener('load',luego);
-              var t=0; window.addEventListener('resize',function(){clearTimeout(t);t=setTimeout(despejar,450);});
-            })();
-          </script>
-        </div>
-        <!-- CRUCE:FIN -->
       </div>
       <!-- EVIDENCIAS-CABECERA:FIN -->
 
@@ -1238,5 +1195,46 @@
   <!-- AGS-ANALYTICS -->
   <script defer src="/assets/ags-analytics.js" data-sitio="tareapp"></script>
   <!-- /AGS-ANALYTICS -->
+  <!-- CRUCE:INICIO (14-dic-2026, flotante): botón que flota y titila hacia la otra página principal; sin títulos: el medidor no cambia -->
+  <div class="cruce-flota">
+  <style>
+    [data-int] .cruce-flota{position:fixed;z-index:50;left:max(14px,env(safe-area-inset-left,0px));
+      bottom:max(18px,env(safe-area-inset-bottom,0px));margin:0!important;padding:0!important;max-width:calc(100vw - 94px);
+      pointer-events:none;transition:bottom .45s cubic-bezier(.23,1,.32,1)}
+    html[data-int].ags-ck-abierto .cruce-flota{bottom:calc(var(--ags-ck-alto,88px) + 14px)}
+    @media (min-width:760px){
+      [data-int] .cruce-flota{left:24px;bottom:24px;max-width:calc(100vw - 112px)}
+      html[data-int].ags-ck-abierto .cruce-flota{bottom:calc(var(--ags-ck-alto,84px) + 26px)}
+    }
+    [data-int] .footer{padding-bottom:92px!important}
+    [data-int] .cruce-flota a.cruce-btn{pointer-events:auto;position:relative;box-sizing:border-box;display:inline-flex;
+      align-items:center;gap:.5em;max-width:100%;min-height:48px;padding:.7em 1.05em;background:var(--lima,#C8F03C)!important;
+      color:var(--tinta,#16120E)!important;border:2.5px solid var(--tinta,#16120E);border-radius:999px;
+      box-shadow:4px 4px 0 var(--tinta,#16120E);font-family:"Archivo",system-ui,sans-serif;font-weight:800;
+      font-size:clamp(.8rem,3.9vw,1.06rem);line-height:1.1;letter-spacing:-.005em;text-decoration:none!important;
+      white-space:nowrap;-webkit-tap-highlight-color:transparent;transition:transform .15s ease,box-shadow .15s ease}
+    @media (hover:hover){
+      [data-int] .cruce-flota a.cruce-btn:hover{transform:translate(-2px,-2px);box-shadow:6px 6px 0 var(--tinta,#16120E)}
+      [data-int] .cruce-flota a.cruce-btn:hover .cruce-flecha{transform:translateX(3px)}
+    }
+    [data-int] .cruce-flota a.cruce-btn:active{transform:translate(2px,2px);box-shadow:2px 2px 0 var(--tinta,#16120E)}
+    [data-int] .cruce-flota a.cruce-btn:focus-visible{outline:3px solid var(--azul,#2B3CFF);outline-offset:4px}
+    [data-int] .cruce-flota .cruce-punto{width:.66em;height:.66em;border-radius:50%;background:var(--coral,#FF5A4E);
+      border:2px solid var(--tinta,#16120E);flex:none}
+    [data-int] .cruce-flota .cruce-flecha{font-weight:900;transition:transform .15s ease}
+    [data-int] .cruce-flota a.cruce-btn::after{content:"";position:absolute;inset:-2.5px;border-radius:999px;pointer-events:none}
+    @media (prefers-reduced-motion:no-preference){
+      [data-int] .cruce-flota a.cruce-btn{animation:cruce-entra .6s cubic-bezier(.2,.9,.3,1.2) .9s backwards}
+      [data-int] .cruce-flota a.cruce-btn::after{animation:cruce-halo 1.8s ease-out 1.5s infinite}
+      [data-int] .cruce-flota .cruce-punto{animation:cruce-titila .9s ease-in-out infinite alternate}
+    }
+    @keyframes cruce-entra{from{opacity:0;transform:translateY(130%)}}
+    @keyframes cruce-halo{0%{box-shadow:0 0 0 0 rgba(200,240,60,.9)}70%,100%{box-shadow:0 0 0 16px rgba(200,240,60,0)}}
+    @keyframes cruce-titila{from{opacity:1}to{opacity:.12}}
+    @media print{[data-int] .cruce-flota{display:none!important}}
+  </style>
+    <a class="cruce-btn" href="/procedimiento/" data-ags="cruce flotante: como trabajamos"><span class="cruce-punto" aria-hidden="true"></span><span>Mira cómo trabajamos</span><span class="cruce-flecha" aria-hidden="true">→</span></a>
+  </div>
+  <!-- CRUCE:FIN -->
 </body>
 </html>
