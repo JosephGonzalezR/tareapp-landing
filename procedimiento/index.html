@@ -248,6 +248,37 @@
         <p>Un proceso claro y sin sorpresas. Precio cerrado antes de empezar y ajustes hasta que tu trabajo calce con la rúbrica.</p>
       </div>
 
+      <!-- PROC-GARANTIAS:INICIO (14-dic-2026): lo mismo que la página dice más abajo, arriba; el h2 oculto es la franja del medidor -->
+      <style>
+        .proc-garantias{position:relative;z-index:2;max-width:860px;margin:0 auto clamp(22px,3.4vw,40px);display:grid;
+          grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(14px,2vw,22px)}
+        @media (max-width:640px){.proc-garantias{grid-template-columns:1fr}}
+        .proc-garantias .pg-card{display:grid;grid-template-columns:auto 1fr;align-items:center;align-content:start;column-gap:12px;row-gap:8px;
+          margin:0;padding:clamp(18px,2.4vw,24px);background:var(--amarillo,#F7C948);color:var(--tinta,#16120E);
+          border:2.5px solid var(--tinta,#16120E);border-radius:24px;box-shadow:5px 5px 0 var(--tinta,#16120E)}
+        .proc-garantias .pg-card--pago{background:var(--lima,#C8F03C)}
+        .proc-garantias .pg-ic{font-size:28px;line-height:1}
+        .proc-garantias .pg-tit{margin:0;font-family:"Archivo",system-ui,sans-serif;font-weight:900;font-stretch:125%;
+          text-transform:uppercase;font-size:1.05rem;line-height:1.05;letter-spacing:-.01em;color:var(--tinta,#16120E)}
+        .proc-garantias .pg-txt{grid-column:1/-1;margin:0;font-size:.98rem;line-height:1.5;color:rgba(22,18,14,.88)}
+        .proc-garantias .pg-txt strong{color:var(--tinta,#16120E)}
+        @media (max-width:420px){.proc-garantias .pg-tit{font-size:.96rem;font-stretch:112%}.proc-garantias .pg-ic{font-size:24px}}
+      </style>
+      <div class="proc-garantias">
+        <h2 class="sr-only">Correcciones sin costo y pago en dos partes</h2>
+        <div class="pg-card">
+          <span class="pg-ic" aria-hidden="true">🔄</span>
+          <p class="pg-tit">Correcciones sin costo</p>
+          <p class="pg-txt">Si tu docente pide <strong>ajustes según tu rúbrica</strong>, los hacemos <strong>sin costo adicional</strong>.</p>
+        </div>
+        <div class="pg-card pg-card--pago">
+          <span class="pg-ic" aria-hidden="true">💳</span>
+          <p class="pg-tit">Pagas en dos partes</p>
+          <p class="pg-txt">Para empezar pagas el <strong>50&nbsp;%</strong> y el <strong>saldo al entregar</strong>.</p>
+        </div>
+      </div>
+      <!-- PROC-GARANTIAS:FIN -->
+
       <div class="steps">
         <div class="step">
           <div class="step__num">1</div>
