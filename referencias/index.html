@@ -683,6 +683,43 @@
           <h2 id="t-trabajos">Trabajos que entregamos</h2>
         </div>
         <div class="obras">
+          <!-- TRABAJOS-SEMANA:INICIO (trabajos y videos de la semana) -->
+          <style>
+            #trabajos>.obras{grid-auto-flow:row dense}
+            .ev-vid{grid-column:span 2;display:flex;flex-direction:column;margin:0;color:var(--tinta,#16120E);background:var(--papel,#FFFAF0);border:2.5px solid var(--tinta,#16120E);border-radius:16px;box-shadow:5px 5px 0 var(--amarillo,#F7C948);overflow:hidden}
+            .ev-vid__caja{position:relative;flex:1 1 auto;min-height:0;aspect-ratio:16/9;background:#e9e5dc;border-bottom:2.5px solid var(--tinta,#16120E)}
+            .ev-vid__caja video{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:contain;background:#e9e5dc}
+            .ev-vid .obra__pags{pointer-events:none}
+          </style>
+          <button class="obra ev-sem" type="button" data-doc="/v2/img/informes/navisworks-simulacion-4d-obra-gruesa/" data-paginas='[[1100,1424],[1100,1424],[1100,1424],[1100,1424],[1100,1424],[1100,1424],[1100,1424],[1100,1424],[1100,1424]]' data-titulo="Simulación 4D de la obra gruesa de un edificio" data-soft="Navisworks">
+            <span class="obra__portada obra__portada--horizontal" data-m="/v2/img/informes/navisworks-simulacion-4d-obra-gruesa/portada.webp"><span class="obra__pags">9 págs.</span><span class="obra__abrir">Ver completo</span></span>
+            <span class="obra__txt"><span class="obra__area">Construcción</span><b>Simulación 4D de la obra gruesa de un edificio</b><span class="obra__soft"><span>Navisworks</span></span></span>
+          </button>
+          <figure class="ev-vid ev-sem">
+            <div class="ev-vid__caja"><video controls muted playsinline preload="none" poster="/v2/img/informes/navisworks-simulacion-4d-obra-gruesa-video/poster.jpg"><source src="/v2/img/informes/navisworks-simulacion-4d-obra-gruesa-video/video.mp4" type="video/mp4"></video><span class="obra__pags">Video</span></div>
+            <figcaption class="obra__txt"><span class="obra__area">Construcción</span><b>Simulación 4D de la obra gruesa de un edificio</b><span class="obra__soft"><span>Navisworks</span></span></figcaption>
+          </figure>
+          <button class="obra ev-sem" type="button" data-doc="/v2/img/informes/revit-modelo-3d-complejo-seis-bloques-hotel/" data-paginas='[[1247,989],[1235,989],[1235,989],[1235,989],[1247,989],[1235,989]]' data-titulo="Modelo 3D de un complejo de seis bloques con hotel" data-soft="Revit">
+            <span class="obra__portada obra__portada--horizontal" data-m="/v2/img/informes/revit-modelo-3d-complejo-seis-bloques-hotel/portada.webp"><span class="obra__pags">6 págs.</span><span class="obra__abrir">Ver completo</span></span>
+            <span class="obra__txt"><span class="obra__area">Arquitectura</span><b>Modelo 3D de un complejo de seis bloques con hotel</b><span class="obra__soft"><span>Revit</span></span></span>
+          </button>
+          <button class="obra ev-sem" type="button" data-doc="/v2/img/informes/revit-modelo-3d-arquitectonico-estructural/" data-paginas='[[1247,989],[1247,989],[1247,989]]' data-titulo="Modelo 3D arquitectónico y estructural de un hotel" data-soft="Revit">
+            <span class="obra__portada obra__portada--horizontal" data-m="/v2/img/informes/revit-modelo-3d-arquitectonico-estructural/portada.webp"><span class="obra__pags">3 págs.</span><span class="obra__abrir">Ver completo</span></span>
+            <span class="obra__txt"><span class="obra__area">Arquitectura</span><b>Modelo 3D arquitectónico y estructural de un hotel</b><span class="obra__soft"><span>Revit</span></span></span>
+          </button>
+          <button class="obra ev-sem" type="button" data-doc="/v2/img/informes/autocad-planos-cimentacion-losas-aligeradas/" data-paginas='[[1235,989],[1235,989],[1235,989],[1235,989]]' data-titulo="Planos de cimentación y losas aligeradas de un hotel" data-soft="AutoCAD">
+            <span class="obra__portada obra__portada--horizontal" data-m="/v2/img/informes/autocad-planos-cimentacion-losas-aligeradas/portada.webp"><span class="obra__pags">4 págs.</span><span class="obra__abrir">Ver completo</span></span>
+            <span class="obra__txt"><span class="obra__area">Construcción</span><b>Planos de cimentación y losas aligeradas de un hotel</b><span class="obra__soft"><span>AutoCAD</span></span></span>
+          </button>
+          <button class="obra ev-sem" type="button" data-doc="/v2/img/informes/autocad-modelo-3d-pisos-edificio-maqueta/" data-paginas='[[1400,990],[1400,990],[1400,990],[1400,990],[1400,990],[1400,990],[1400,990],[1400,990],[1400,990]]' data-titulo="Modelo 3D por pisos de un edificio para maqueta" data-soft="AutoCAD">
+            <span class="obra__portada obra__portada--horizontal" data-m="/v2/img/informes/autocad-modelo-3d-pisos-edificio-maqueta/portada.webp"><span class="obra__pags">9 págs.</span><span class="obra__abrir">Ver completo</span></span>
+            <span class="obra__txt"><span class="obra__area">Arquitectura</span><b>Modelo 3D por pisos de un edificio para maqueta</b><span class="obra__soft"><span>AutoCAD</span></span></span>
+          </button>
+          <button class="obra ev-sem" type="button" data-doc="/v2/img/informes/power-bi-dashboard-centros-costo-cuentas/" data-paginas='[[1400,990],[1400,990],[1400,990],[1400,990],[1400,990]]' data-titulo="Dashboard de centros de costo, cuentas y proveedores" data-soft="Power BI">
+            <span class="obra__portada obra__portada--horizontal" data-m="/v2/img/informes/power-bi-dashboard-centros-costo-cuentas/portada.webp"><span class="obra__pags">5 págs.</span><span class="obra__abrir">Ver completo</span></span>
+            <span class="obra__txt"><span class="obra__area">Datos y finanzas</span><b>Dashboard de centros de costo, cuentas y proveedores</b><span class="obra__soft"><span>Power BI</span></span></span>
+          </button>
+          <!-- TRABAJOS-SEMANA:FIN -->
           <button class="obra" type="button" data-doc="/v2/img/informes/iluminacion-sala-reuniones/" data-paginas='[[1100,1424],[1100,1424],[1100,1424],[1100,1424],[1100,1424],[1100,1424],[1100,1424],[1100,1424],[1100,1424],[1100,1424],[1100,1424],[1100,1424],[1100,1424],[1100,1424]]' data-titulo="Alumbrado normal y de emergencia de una sala de reuniones" data-soft="Python · Word">
             <span class="obra__portada" data-m="/v2/img/informes/iluminacion-sala-reuniones/portada.webp"><span class="obra__pags">14 págs.</span><span class="obra__abrir">Ver completo</span></span>
             <span class="obra__txt"><span class="obra__area">Eléctrica</span><b>Alumbrado normal y de emergencia de una sala de reuniones</b><span class="obra__soft"><span>Python</span><span>Word</span></span></span>
